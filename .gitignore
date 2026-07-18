@@ -1,0 +1,30 @@
+# Byte-compiled / cached
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Build artifacts
+build/
+dist/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Profile reports produced by the tool
+*.profile.json
+base.json
+head.json
+
+# OS / editor
+.DS_Store
+*.swp

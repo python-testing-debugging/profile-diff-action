@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "profile-diff"
+version = "0.1.0"
+description = "Profile a pytest suite, script, or callable and diff CPU/memory hotspots across branches as a PR comment."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "python-testing-debugging" }]
+keywords = [
+    "profiling",
+    "cprofile",
+    "tracemalloc",
+    "performance",
+    "regression",
+    "pytest",
+    "github-actions",
+    "ci",
+    "benchmark",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: System :: Benchmark",
+    "Framework :: Pytest",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://python-testing-debugging.com"
+Source = "https://github.com/python-testing-debugging/profile-diff-action"
+
+[project.scripts]
+profile-diff = "profile_diff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["profile_diff*"]
+exclude = ["tests*", "examples*"]
